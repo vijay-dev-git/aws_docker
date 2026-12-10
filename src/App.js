@@ -9,7 +9,11 @@ const App = () => {
     <div className="App">
       <Confetti />
       <header className="App-header">
+<<<<<<< HEAD
         <h1 style={{ marginBottom: "0px" }}>Congratulationsss!!!</h1>
+=======
+        <h1 style={{ marginBottom: "0px" }}>Congratulations Vijay!!!</h1>
+>>>>>>> 6c0434f9394e486423bebea3c8160df6d0150cbe
         <p style={{ marginTop: "10px", marginBottom: "50px" }}>
           You ran your first container.
         </p>
